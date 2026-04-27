@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "AnyEvent-HTTP-2.25.tar.gz",
+      "gost12": "2262eb9a8a035b7ea931add16891bf6d1911de8908fdf7be2c080aab91021f11",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "AnyEvent-HTTP-2.25.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/AnyEvent-HTTP-2.25.tar.gz",
+      "sha256": "5cfa53416124176f6f4cd32b00ea8ca79a2d5df51258683989cd04fe86e25013",
+      "size": 28514,
+      "token": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/AnyEvent-HTTP-2.25.tar.gz",
+      "wanted": "AnyEvent-HTTP-2.25.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-AnyEvent-HTTP",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.25-1",
+    "name": "perl-AnyEvent-HTTP",
+    "release": "1",
+    "version": "2.25"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-AnyEvent-HTTP.spec",
+    "gost12": "6f54206eb0e7d18cbf66d966303b7eec3bea8fff49b80fb2e942bcfa1c0f1296",
+    "preprocessed_sha256": "fca921c97e58168774f5f3e20d5f6f7bb355fd7c2bebfc4353b0a01fccd82a37",
+    "sha256": "caa9255b1de7113be0c2a1d514129767d740fb44ecfe01c4d9043886bc3a9d25"
+  }
+}

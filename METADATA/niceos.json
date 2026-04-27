@@ -1,0 +1,113 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-anyevent-http:perl-anyevent-http:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(AnyEvent) >= 5.33",
+      "perl(AnyEvent::Handle)",
+      "perl(AnyEvent::Impl::Perl)",
+      "perl(AnyEvent::Socket)",
+      "perl(AnyEvent::Util)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Time::Local)",
+      "perl(URI)",
+      "perl(common::sense) >= 3.3"
+    ],
+    "Requires": [
+      "perl(AnyEvent) >= 5.33",
+      "perl(AnyEvent::Handle)",
+      "perl(AnyEvent::Socket)",
+      "perl(AnyEvent::Util)",
+      "perl(URI)",
+      "perl(common::sense) >= 3.3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-AnyEvent-HTTP@2.25-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4532b7f1c0d07ffc5c5f7b2de07e721613bde22da91b1eeadf37ea941fe350bc",
+  "metadata_format": 2,
+  "package_dir": "perl-AnyEvent-HTTP",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-AnyEvent-HTTP.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "AnyEvent-HTTP-2.25.tar.gz",
+        "gost12": "2262eb9a8a035b7ea931add16891bf6d1911de8908fdf7be2c080aab91021f11",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "AnyEvent-HTTP-2.25.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/AnyEvent-HTTP-2.25.tar.gz",
+        "sha256": "5cfa53416124176f6f4cd32b00ea8ca79a2d5df51258683989cd04fe86e25013",
+        "size": 28514,
+        "token": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/AnyEvent-HTTP-2.25.tar.gz",
+        "wanted": "AnyEvent-HTTP-2.25.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.25-1",
+    "gost12": "6f54206eb0e7d18cbf66d966303b7eec3bea8fff49b80fb2e942bcfa1c0f1296",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-AnyEvent-HTTP",
+    "preprocessed_sha256": "fca921c97e58168774f5f3e20d5f6f7bb355fd7c2bebfc4353b0a01fccd82a37",
+    "release": "1",
+    "sha256": "caa9255b1de7113be0c2a1d514129767d740fb44ecfe01c4d9043886bc3a9d25",
+    "summary": "Simple but non-blocking HTTP/HTTPS client",
+    "url": "https://metacpan.org/release/AnyEvent-HTTP",
+    "version": "2.25"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

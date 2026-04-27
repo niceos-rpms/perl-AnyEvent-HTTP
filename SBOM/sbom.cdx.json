@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/AnyEvent-HTTP"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-AnyEvent-HTTP",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-AnyEvent-HTTP"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.25-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "caa9255b1de7113be0c2a1d514129767d740fb44ecfe01c4d9043886bc3a9d25"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4532b7f1c0d07ffc5c5f7b2de07e721613bde22da91b1eeadf37ea941fe350bc"
+        }
+      ],
+      "purl": "pkg:rpm/perl-AnyEvent-HTTP@2.25-1",
+      "type": "library",
+      "version": "2.25-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5cfa53416124176f6f4cd32b00ea8ca79a2d5df51258683989cd04fe86e25013"
+        }
+      ],
+      "name": "AnyEvent-HTTP-2.25.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/AnyEvent-HTTP-2.25.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "AnyEvent-HTTP-2.25.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/AnyEvent-HTTP"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-AnyEvent-HTTP",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-AnyEvent-HTTP"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.25-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "caa9255b1de7113be0c2a1d514129767d740fb44ecfe01c4d9043886bc3a9d25"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4532b7f1c0d07ffc5c5f7b2de07e721613bde22da91b1eeadf37ea941fe350bc"
+        }
+      ],
+      "purl": "pkg:rpm/perl-AnyEvent-HTTP@2.25-1",
+      "type": "library",
+      "version": "2.25-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
